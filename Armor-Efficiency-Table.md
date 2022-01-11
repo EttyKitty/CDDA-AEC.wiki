@@ -15,7 +15,7 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | tac vest | 51 | 2 | 2.0 | 5.1 | Strapped |
 | light load bearing vest | 33 | 0 | 1.5 | 4.9 | Strapped |
 | load bearing vest | 51 | 0 | 1.5 | 7.6 | Strapped |
-| heavy load bearing vest | 34 | 0 | 1.5 | 5.1 | Strapped |
+| heavy load bearing vest | 42 | 0 | 1.5 | 6.3 | Strapped |
 | tactical radio pouch | 10 | 0 | 0.5 | 0.5 | Waist |
 | gadget pouch | 10 | 0 | 0.5 | 0.5 | Waist |
 | H2O pouch | 10 | 0 | 0.5 | 0.5 | Waist |
@@ -90,9 +90,9 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | santa jacket | 95 | 10 | 3.0 | 2.9 | Outer |
 | short santa jacket | 75 | 3 | 1.5 | 3.8 | Outer |
 | ski jacket | 95 | 8 | 3.0 | 3.6 | Outer |
-| sleeveless duster | 36 | 3 | 0.3 | 0.4 | Outer |
-| sleeveless fur duster | 36 | 3 | 1.0 | 1.2 | Outer |
-| sleeveless leather duster | 36 | 3 | 3.0 | 3.6 | Outer |
+| sleeveless duster | 27 | 3 | 0.3 | 0.3 | Outer |
+| sleeveless fur duster | 27 | 3 | 1.0 | 0.9 | Outer |
+| sleeveless leather duster | 27 | 3 | 3.0 | 2.7 | Outer |
 | sleeveless trenchcoat | 90 | 4 | 0.3 | 0.7 | Outer |
 | sleeveless fur trenchcoat | 90 | 4 | 6.0 | 13.5 | Outer |
 | sleeveless leather trenchcoat | 90 | 4 | 3.0 | 6.8 | Outer |
@@ -119,7 +119,7 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | combat exoskeleton | 100 | 50 | 95.7 | 19.1 | Normal |
 | heavy combat exoskeleton | 100 | 60 | 109.3 | 18.2 | Normal |
 | field combat exoskeleton | 100 | 40 | 49.3 | 12.3 | Normal |
-| Hub 01 modular defense system | 40 | 2 | 4.5 | 9.0 | Outer |
+| Hub 01 modular defense system | 30 | 2 | 4.5 | 6.8 | Outer |
 | abstract mantle | 34 | 2 | 12.0 | 20.4 | Outer |
 | abstract mantle | 34 | 2 | 12.0 | 20.4 | Outer |
 | axe ring holster | 5 | 2 | 4.0 | 1.0 | Waist |
@@ -229,7 +229,7 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | armored leather vest | 90 | 8 | 9.0 | 10.1 | Outer |
 | EOD jacket | 100 | 80 | 35.0 | 4.4 | Outer |
 | light EOD jacket | 100 | 40 | 16.3 | 4.1 | Outer |
-| leather apron | 28 | 2 | 4.0 | 5.6 | Strapped |
+| leather apron | 21 | 2 | 4.0 | 4.2 | Strapped |
 | blazer | 85 | 8 | 1.5 | 1.6 | Outer |
 | combat shirt | 95 | 2 | 0.3 | 1.4 | Normal |
 | dress | 85 | 4 | 0.2 | 0.4 | Normal |
@@ -251,9 +251,9 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | luxury santa dress | 100 | 4 | 1.2 | 3.0 | Normal |
 | short santa dress | 16 | 2 | 0.3 | 0.2 | Normal |
 | sheriff's shirt | 90 | 2 | 0.2 | 0.9 | Normal |
-| grass shirt | 16 | 2 | 0.5 | 0.4 | Normal |
+| grass shirt | 12 | 2 | 0.5 | 0.3 | Normal |
 | striped shirt | 90 | 2 | 0.2 | 0.9 | Normal |
-| sundress | 20 | 0 | 0.1 | 0.2 | Normal |
+| sundress | 22 | 0 | 0.1 | 0.2 | Normal |
 | sweater | 95 | 5 | 1.0 | 1.9 | Normal |
 | sweatshirt | 95 | 5 | 1.0 | 1.9 | Normal |
 | work t-shirt | 90 | 2 | 0.2 | 0.9 | Normal |
@@ -291,7 +291,7 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | winter survivor suit | 100 | 10 | 11.2 | 11.2 | Normal |
 | survivor wetsuit | 100 | 5 | 5.5 | 11.0 | Normal |
 | survivor duster | 85 | 3 | 5.2 | 14.7 | Outer |
-| sleeveless survivor duster | 34 | 3 | 3.5 | 4.0 | Outer |
+| sleeveless survivor duster | 26 | 3 | 3.5 | 3.0 | Outer |
 | survivor trenchcoat | 85 | 4 | 5.2 | 11.1 | Outer |
 | sleeveless survivor trenchcoat | 85 | 4 | 5.2 | 11.1 | Outer |
 | survivor duffel bag | 40 | 8 | 3.0 | 1.5 | Strapped |
@@ -310,7 +310,7 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | winter survivor suit | 100 | 10 | 11.2 | 11.2 | Normal |
 | survivor wetsuit | 100 | 5 | 5.5 | 11.0 | Normal |
 | survivor belt | 15 | 2 | 4.0 | 3.0 | Waist |
-| survivor harness | 8 | 4 | 3.0 | 0.6 | Strapped |
+| survivor harness | 10 | 4 | 3.0 | 0.8 | Strapped |
 
 </details>
 
@@ -534,15 +534,15 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | pair of 2-by-arm guards | 28 | 9 | 7.5 | 2.3 | Outer |
-| pair of chitin arm guards | 4 | 4 | 10.5 | 1.1 | Outer |
-| pair of hard arm guards | 36 | 5 | 5.2 | 3.7 | Outer |
-| pair of leather arm guards | 5 | 4 | 8.0 | 1.0 | Outer |
-| pair of steel arm guards | 38 | 8 | 16.0 | 7.6 | Outer |
-| pair of metal arm guards | 38 | 13 | 12.0 | 3.5 | Outer |
+| pair of chitin arm guards | 18 | 4 | 10.5 | 4.7 | Outer |
+| pair of hard arm guards | 24 | 5 | 5.2 | 2.5 | Outer |
+| pair of leather arm guards | 19 | 4 | 8.0 | 3.8 | Outer |
+| pair of steel arm guards | 25 | 8 | 16.0 | 5.0 | Outer |
+| pair of metal arm guards | 36 | 13 | 12.0 | 3.3 | Outer |
 | pair of paper arm guards | 28 | 4 | 3.0 | 2.1 | Outer |
 | pair of improvised tire arm guards | 28 | 4 | 12.0 | 8.4 | Outer |
 | pair of scrap arm guards | 28 | 6 | 10.0 | 4.7 | Outer |
-| pair of tire arm guards | 32 | 14 | 12.0 | 2.7 | Outer |
+| pair of tire arm guards | 30 | 14 | 12.0 | 2.6 | Outer |
 | pair of neoprene arm sleeves | 70 | 2 | 2.5 | 8.8 | Skintight |
 | pair of chainmail sleeves | 95 | 10 | 10.5 | 10.0 | Normal |
 | pair of elbow pads | 4 | 0 | 7.5 | 3.0 | Outer |
@@ -607,10 +607,10 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | combat exoskeleton | 100 | 50 | 95.7 | 19.1 | Normal |
 | heavy combat exoskeleton | 100 | 60 | 109.3 | 18.2 | Normal |
 | field combat exoskeleton | 100 | 40 | 49.3 | 12.3 | Normal |
-| Hub 01 modular defense system | 40 | 2 | 4.5 | 9.0 | Outer |
+| Hub 01 modular defense system | 30 | 2 | 4.5 | 6.8 | Outer |
 | abstract mantle | 34 | 2 | 12.0 | 20.4 | Outer |
 | abstract mantle | 34 | 2 | 12.0 | 20.4 | Outer |
-| abstract armored vambraces | 33 | 3 | 9.0 | 9.9 | Outer |
+| abstract armored vambraces | 19 | 3 | 9.0 | 5.7 | Outer |
 | briefcase | 10 | 30 | 4.0 | 0.1 | Strapped |
 | violin case | 10 | 30 | 16.7 | 0.6 | Strapped |
 | armband pouch | 20 | 1 | 3.0 | 6.0 | Strapped |
@@ -678,12 +678,12 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | santa dress | 20 | 3 | 0.6 | 0.4 | Normal |
 | luxury santa dress | 100 | 4 | 1.2 | 3.0 | Normal |
 | sheriff's shirt | 90 | 2 | 0.2 | 0.9 | Normal |
-| grass shirt | 16 | 2 | 0.5 | 0.4 | Normal |
+| grass shirt | 12 | 2 | 0.5 | 0.3 | Normal |
 | striped shirt | 90 | 2 | 0.2 | 0.9 | Normal |
 | sweater | 95 | 5 | 1.0 | 1.9 | Normal |
 | sweatshirt | 95 | 5 | 1.0 | 1.9 | Normal |
 | wool hoodie | 95 | 3 | 1.0 | 3.2 | Outer |
-| pair of arm warmers | 40 | 1 | 0.5 | 2.0 | Skintight |
+| pair of arm warmers | 27 | 1 | 0.5 | 1.4 | Skintight |
 | long underwear top | 95 | 2 | 0.2 | 1.0 | Skintight |
 | thermal shirt | 95 | 0 | 0.2 | 1.9 | Skintight |
 | nomad jumpsuit | 93 | 4 | 6.0 | 14.0 | Normal |
@@ -792,12 +792,12 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | birchbark quiver | 10 | 5 | 2.5 | 0.5 | Waist |
 | grenade pouch | 10 | 4 | 1.5 | 0.4 | Strapped |
 | stone pouch | 10 | 4 | 1.5 | 0.4 | Strapped |
-| pair of knee-high boots | 5 | 9 | 4.0 | 0.2 | Normal |
-| pair of motorcycle police boots | 5 | 6 | 4.0 | 0.3 | Outer |
+| pair of knee-high boots | 20 | 9 | 4.0 | 0.9 | Normal |
+| pair of motorcycle police boots | 20 | 6 | 4.0 | 1.3 | Outer |
 | pair of thigh-high boots | 20 | 6 | 4.0 | 1.3 | Normal |
 | pair of thigh-high boots | 20 | 6 | 4.0 | 1.3 | Normal |
-| pair of stockings | 40 | 2 | 0.1 | 0.2 | Skintight |
-| pair of tentacle stockings | 40 | 4 | 0.1 | 0.1 | Skintight |
+| pair of stockings | 27 | 2 | 0.1 | 0.1 | Skintight |
+| pair of tentacle stockings | 27 | 4 | 0.1 | 0.1 | Skintight |
 | cloak | 65 | 4 | 0.4 | 0.7 | Outer |
 | fur cloak | 65 | 6 | 1.2 | 1.3 | Outer |
 | leather cloak | 65 | 6 | 3.0 | 3.2 | Outer |
@@ -823,33 +823,33 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | kittel | 80 | 5 | 0.3 | 0.5 | Normal |
 | robe | 80 | 4 | 2.0 | 4.0 | Outer |
 | samghati | 90 | 1 | 0.5 | 4.5 | Outer |
-| sleeveless duster | 36 | 3 | 0.3 | 0.4 | Outer |
-| sleeveless fur duster | 36 | 3 | 1.0 | 1.2 | Outer |
-| sleeveless leather duster | 36 | 3 | 3.0 | 3.6 | Outer |
+| sleeveless duster | 27 | 3 | 0.3 | 0.3 | Outer |
+| sleeveless fur duster | 27 | 3 | 1.0 | 0.9 | Outer |
+| sleeveless leather duster | 27 | 3 | 3.0 | 2.7 | Outer |
 | sleeveless tunic | 65 | 2 | 1.0 | 3.2 | Normal |
 | thawb | 90 | 4 | 0.2 | 0.5 | Normal |
 | tunic | 75 | 2 | 0.3 | 1.1 | Normal |
 | rag tunic | 65 | 5 | 0.3 | 0.4 | Normal |
 | tuxedo | 95 | 6 | 0.5 | 0.8 | Normal |
 | holster | 1 | 3 | 2.0 | 0.1 | Strapped |
-| XL holster | 4 | 2 | 2.0 | 0.4 | Strapped |
+| XL holster | 3 | 2 | 2.0 | 0.3 | Strapped |
 | pair of 2-by-shin guards | 28 | 9 | 7.5 | 2.3 | Outer |
-| pair of chitin leg guards | 4 | 2 | 14.0 | 2.8 | Outer |
+| pair of chitin leg guards | 18 | 2 | 14.0 | 12.6 | Outer |
 | turnout trousers | 100 | 12 | 3.3 | 2.8 | Outer |
 | chainmail leggings | 95 | 10 | 10.0 | 9.5 | Normal |
-| cataphract leggings | 38 | 7 | 17.5 | 9.5 | Outer |
+| cataphract leggings | 25 | 7 | 17.5 | 6.2 | Outer |
 | leather chaps | 65 | 3 | 6.0 | 13.0 | Outer |
 | fencing pants | 95 | 6 | 2.0 | 3.2 | Normal |
 | pair of knee pads | 4 | 0 | 7.5 | 3.0 | Outer |
-| pair of bronze greaves | 5 | 5 | 13.0 | 1.3 | Outer |
-| pair of hard leg guards | 36 | 10 | 7.0 | 2.5 | Outer |
-| pair of steel leg guards | 38 | 4 | 16.0 | 15.2 | Outer |
-| pair of iron greaves | 5 | 3 | 12.0 | 2.0 | Outer |
-| pair of metal leg guards | 38 | 13 | 9.0 | 2.6 | Outer |
+| pair of bronze greaves | 19 | 5 | 13.0 | 4.9 | Outer |
+| pair of hard leg guards | 24 | 10 | 7.0 | 1.7 | Outer |
+| pair of steel leg guards | 25 | 4 | 16.0 | 10.0 | Outer |
+| pair of iron greaves | 19 | 3 | 12.0 | 7.6 | Outer |
+| pair of metal leg guards | 36 | 13 | 9.0 | 2.5 | Outer |
 | pair of paper leg guards | 28 | 4 | 3.0 | 2.1 | Outer |
 | pair of improvised tire leg guards | 28 | 4 | 12.0 | 8.4 | Outer |
 | pair of scrap leg guards | 28 | 6 | 10.0 | 4.7 | Outer |
-| pair of tire leg guards | 32 | 14 | 12.0 | 2.7 | Outer |
+| pair of tire leg guards | 30 | 14 | 12.0 | 2.6 | Outer |
 | motorcycle pants | 100 | 10 | 2.2 | 2.2 | Normal |
 | EOD trousers | 100 | 80 | 26.2 | 3.3 | Outer |
 | light EOD trousers | 100 | 40 | 12.2 | 3.0 | Outer |
@@ -908,10 +908,10 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | combat exoskeleton | 100 | 50 | 95.7 | 19.1 | Normal |
 | heavy combat exoskeleton | 100 | 60 | 109.3 | 18.2 | Normal |
 | field combat exoskeleton | 100 | 40 | 49.3 | 12.3 | Normal |
-| Hub 01 modular defense system | 40 | 2 | 4.5 | 9.0 | Outer |
+| Hub 01 modular defense system | 30 | 2 | 4.5 | 6.8 | Outer |
 | abstract armored skirt | 34 | 1 | 12.0 | 40.8 | Outer |
 | abstract armored skirt | 34 | 1 | 12.0 | 40.8 | Outer |
-| abstract armored greaves | 33 | 3 | 9.0 | 9.9 | Outer |
+| abstract armored greaves | 19 | 3 | 9.0 | 5.7 | Outer |
 | scabbard | 3 | 3 | 2.2 | 0.2 | Strapped |
 | sheath | 1 | 0 | 2.0 | 0.2 | Strapped |
 | birchbark sheath | 1 | 0 | 2.5 | 0.2 | Strapped |
@@ -964,7 +964,7 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | shark suit | 100 | 15 | 12.0 | 8.0 | Normal |
 | cataphract armor | 19 | 6 | 17.5 | 5.5 | Outer |
 | cuirass | 19 | 4 | 16.0 | 7.6 | Outer |
-| leather apron | 28 | 2 | 4.0 | 5.6 | Strapped |
+| leather apron | 21 | 2 | 4.0 | 4.2 | Strapped |
 | dress | 85 | 4 | 0.2 | 0.4 | Normal |
 | wedding dress | 90 | 22 | 0.2 | 0.1 | Normal |
 | evening gown | 75 | 7 | 0.3 | 0.3 | Normal |
@@ -974,14 +974,14 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | luxury santa dress | 100 | 4 | 1.2 | 3.0 | Normal |
 | short santa dress | 16 | 2 | 0.3 | 0.2 | Normal |
 | short santa dress | 16 | 2 | 0.3 | 0.2 | Normal |
-| sundress | 20 | 0 | 0.1 | 0.2 | Normal |
+| sundress | 22 | 0 | 0.1 | 0.2 | Normal |
 | boxer briefs | 20 | 0 | 0.1 | 0.2 | Skintight |
 | boy shorts | 8 | 0 | 0.1 | 0.1 | Skintight |
 | boy shorts | 8 | 0 | 0.1 | 0.1 | Skintight |
 | briefs | 15 | 0 | 0.1 | 0.2 | Skintight |
-| pair of leg warmers | 30 | 1 | 0.1 | 0.3 | Skintight |
-| pair of fur leggings | 30 | 2 | 0.4 | 0.6 | Normal |
-| pair of XL leg warmers | 30 | 4 | 2.0 | 1.5 | Skintight |
+| pair of leg warmers | 20 | 1 | 0.1 | 0.2 | Skintight |
+| pair of fur leggings | 20 | 2 | 0.4 | 0.4 | Normal |
+| pair of XL leg warmers | 20 | 4 | 2.0 | 1.0 | Skintight |
 | long underwear bottom | 95 | 2 | 0.2 | 1.0 | Skintight |
 | panties | 15 | 0 | 0.1 | 0.2 | Skintight |
 | tights | 100 | 0 | 0.1 | 1.0 | Skintight |
@@ -997,7 +997,7 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | light survivor cargo pants | 95 | 4 | 5.2 | 12.3 | Normal |
 | survivor cargo pants | 100 | 5 | 7.0 | 14.0 | Normal |
 | survivor duster | 85 | 3 | 5.2 | 14.7 | Outer |
-| sleeveless survivor duster | 34 | 3 | 3.5 | 4.0 | Outer |
+| sleeveless survivor duster | 26 | 3 | 3.5 | 3.0 | Outer |
 | survivor distributed rigging | 28 | 1 | 3.0 | 8.4 | Strapped |
 | nomad bodyglove | 100 | 0 | 4.0 | 40.0 | Skintight |
 | survivor firesuit | 100 | 5 | 7.0 | 14.0 | Normal |
@@ -1048,8 +1048,8 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | pair of wool foot wraps | 65 | 5 | 1.5 | 1.9 | Skintight |
 | pair of geta | 10 | 5 | 3.5 | 0.7 | Normal |
 | pair of heels | 30 | 25 | 3.0 | 0.4 | Normal |
-| pair of knee-high boots | 5 | 9 | 4.0 | 0.2 | Normal |
-| pair of motorcycle police boots | 5 | 6 | 4.0 | 0.3 | Outer |
+| pair of knee-high boots | 20 | 9 | 4.0 | 0.9 | Normal |
+| pair of motorcycle police boots | 20 | 6 | 4.0 | 1.3 | Outer |
 | pair of leather sandals | 30 | 2 | 3.0 | 4.5 | Normal |
 | pair of lowtop tennis shoes | 80 | 0 | 3.0 | 24.0 | Normal |
 | pair of moccasins | 50 | 1 | 2.0 | 10.0 | Normal |
@@ -1072,8 +1072,8 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | pair of socks | 100 | 0 | 0.2 | 2.0 | Skintight |
 | pair of ankle socks | 80 | 0 | 0.3 | 2.4 | Skintight |
 | pair of wool socks | 100 | 2 | 0.3 | 1.5 | Skintight |
-| pair of stockings | 40 | 2 | 0.1 | 0.2 | Skintight |
-| pair of tentacle stockings | 40 | 4 | 0.1 | 0.1 | Skintight |
+| pair of stockings | 27 | 2 | 0.1 | 0.1 | Skintight |
+| pair of tentacle stockings | 27 | 4 | 0.1 | 0.1 | Skintight |
 | pair of tabi | 100 | 0 | 0.2 | 2.0 | Skintight |
 | pair of gi tabi | 100 | 0 | 0.2 | 2.0 | Skintight |
 | ankle holster | 5 | 3 | 2.0 | 0.3 | Strapped |
