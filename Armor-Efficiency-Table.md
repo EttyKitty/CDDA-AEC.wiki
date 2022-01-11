@@ -3,7 +3,7 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 <details>
   <summary>Spoiler</summary>
 
-| Name | Coverage | Encumbrance | Resist | armor_efficiency | Layer |
+| Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | ammo pouch | 10 | 5 | 2.0 | 0.4 | Waist |
 | ammo satchel | 20 | 4 | 2.0 | 1.0 | Waist |
@@ -318,7 +318,7 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 <details>
   <summary>Spoiler</summary>
 
-| Name | Coverage | Encumbrance | Resist | armor_efficiency | Layer |
+| Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | Jedi cloak | 65 | 3 | 0.3 | 0.7 | Outer |
 | ten-gallon hat | 50 | 10 | 0.3 | 0.1 | Normal |
@@ -423,7 +423,7 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 <details>
   <summary>Spoiler</summary>
 
-| Name | Coverage | Encumbrance | Resist | armor_efficiency | Layer |
+| Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | pair of eclipse glasses | 80 | 10 | 1.0 | 0.8 | Normal |
 | leather eyepatch | 50 | 30 | 2.0 | 0.3 | Skintight |
@@ -489,7 +489,7 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 <details>
   <summary>Spoiler</summary>
 
-| Name | Coverage | Encumbrance | Resist | armor_efficiency | Layer |
+| Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | tactical full helmet | 100 | 11 | 22.0 | 20.0 | Normal |
 | barbute helm | 65 | 5 | 16.0 | 20.8 | Normal |
@@ -531,7 +531,7 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 <details>
   <summary>Spoiler</summary>
 
-| Name | Coverage | Encumbrance | Resist | armor_efficiency | Layer |
+| Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | pair of 2-by-arm guards | 28 | 9 | 7.5 | 2.3 | Outer |
 | pair of chitin arm guards | 4 | 4 | 10.5 | 1.1 | Outer |
@@ -711,7 +711,7 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 <details>
   <summary>Spoiler</summary>
 
-| Name | Coverage | Encumbrance | Resist | armor_efficiency | Layer |
+| Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | wrist bandolier | 5 | 1 | 1.0 | 0.5 | Strapped |
 | Jedi cloak | 65 | 3 | 0.3 | 0.7 | Outer |
@@ -785,7 +785,7 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 <details>
   <summary>Spoiler</summary>
 
-| Name | Coverage | Encumbrance | Resist | armor_efficiency | Layer |
+| Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | leg ammo pouch | 15 | 0 | 2.0 | 3.0 | Strapped |
 | quiver | 10 | 3 | 2.0 | 0.7 | Waist |
@@ -1015,7 +1015,7 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 <details>
   <summary>Spoiler</summary>
 
-| Name | Coverage | Encumbrance | Resist | armor_efficiency | Layer |
+| Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | ankle ammo pouch | 5 | 1 | 2.0 | 1.0 | Strapped |
 | pair of cord sandals | 40 | 5 | 2.0 | 1.6 | Normal |
