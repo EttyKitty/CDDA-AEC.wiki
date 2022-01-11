@@ -1,3 +1,5 @@
+[create an anchor](#anchors-in-markdown)
+
 | Name | average_coverage | average_encumbrance | average_resist | armor_efficiency | layer |
 |-----|-----|-----|-----|-----|-----|
 | ammo pouch | 10 | 5 | 2.0 | 0.4 | WAIST |
