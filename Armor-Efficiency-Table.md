@@ -1,4 +1,8 @@
+To sort it install a browser extension/script which allows sorting GitHub tables. [GitHub Sort Content](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-sort-content) for example.
 ## Torso
+<details>
+  <summary>Spoiler</summary>
+
 | Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | ammo pouch | 10 | 5 | 2.0 | 0.4 | WAIST |
@@ -306,7 +310,14 @@
 | survivor wetsuit | 100 | 10 | 5.5 | 5.5 | MIDDLE |
 | survivor belt | 15 | 2 | 4.0 | 3.0 | WAIST |
 | survivor harness | 8 | 4 | 3.0 | 0.6 | STRAPPED |
+
+</details>
+
 ## Head
+
+<details>
+  <summary>Spoiler</summary>
+
 | Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | Jedi cloak | 65 | 3 | 0.3 | 0.7 | OUTER |
@@ -405,7 +416,14 @@
 | survivor wetsuit hood | 100 | 25 | 5.5 | 2.2 | OUTER |
 | scavenger cowl | 100 | 14 | 5.2 | 3.7 | MIDDLE |
 | survivor firehood | 100 | 30 | 8.8 | 2.9 | OUTER |
+
+</details>
+
 ## Eyes
+
+<details>
+  <summary>Spoiler</summary>
+
 | Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | pair of eclipse glasses | 80 | 10 | 1.0 | 0.8 | MIDDLE |
@@ -465,7 +483,14 @@
 | nomad cowl | 95 | 12 | 4.5 | 3.6 | MIDDLE |
 | scavenger cowl | 100 | 14 | 5.2 | 3.7 | MIDDLE |
 | survivor goggles | 100 | 20 | 9.0 | 4.5 | MIDDLE |
+
+</details>
+
 ## Mouth
+
+<details>
+  <summary>Spoiler</summary>
+
 | Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | tactical full helmet | 100 | 22 | 22.0 | 10.0 | MIDDLE |
@@ -501,7 +526,14 @@
 | faraday chainmail suit | 100 | 30 | 10.5 | 3.5 | OUTER |
 | nomad cowl | 95 | 12 | 4.5 | 3.6 | MIDDLE |
 | scavenger cowl | 100 | 14 | 5.2 | 3.7 | MIDDLE |
+
+</details>
+
 ## Arms
+
+<details>
+  <summary>Spoiler</summary>
+
 | Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | pair of 2-by-arm guards | 28 | 9 | 7.5 | 2.3 | OUTER |
@@ -675,7 +707,14 @@
 | XL survivor suit | 100 | 17 | 9.0 | 5.3 | MIDDLE |
 | winter survivor suit | 100 | 20 | 11.2 | 5.6 | MIDDLE |
 | survivor wetsuit | 100 | 10 | 5.5 | 5.5 | MIDDLE |
+
+</details>
+
 ## Hands
+
+<details>
+  <summary>Spoiler</summary>
+
 | Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | wrist bandolier | 5 | 1 | 1.0 | 0.5 | STRAPPED |
@@ -743,7 +782,14 @@
 | pair of survivor wetsuit gloves | 100 | 25 | 1.8 | 0.7 | MIDDLE |
 | pair of heavy survivor gloves | 100 | 30 | 17.0 | 5.7 | MIDDLE |
 | pair of survivor firegloves | 100 | 30 | 5.2 | 1.7 | MIDDLE |
+
+</details>
+
 ## Legs
+
+<details>
+  <summary>Spoiler</summary>
+
 | Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | leg ammo pouch | 15 | 0 | 2.0 | 3.0 | STRAPPED |
@@ -966,7 +1012,14 @@
 | XL survivor suit | 100 | 17 | 9.0 | 5.3 | MIDDLE |
 | winter survivor suit | 100 | 20 | 11.2 | 5.6 | MIDDLE |
 | survivor wetsuit | 100 | 10 | 5.5 | 5.5 | MIDDLE |
+
+</details>
+
 ## Feet
+
+<details>
+  <summary>Spoiler</summary>
+
 | Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | ankle ammo pouch | 5 | 1 | 2.0 | 1.0 | STRAPPED |
@@ -1057,4 +1110,6 @@
 | nomad bodyglove | 100 | 1 | 4.0 | 40.0 | SKINTIGHT |
 | pair of survivor fireboots | 100 | 35 | 7.5 | 2.1 | MIDDLE |
 | pair of heavy survivor boots | 100 | 35 | 20.0 | 5.7 | MIDDLE |
+
+</details>
 
