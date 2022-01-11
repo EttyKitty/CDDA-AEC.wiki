@@ -1,5 +1,4 @@
-[create an anchor](#anchors-in-markdown)
-
+## Torso
 | Name | average_coverage | average_encumbrance | average_resist | armor_efficiency | layer |
 |-----|-----|-----|-----|-----|-----|
 | ammo pouch | 10 | 5 | 2.0 | 0.4 | WAIST |
@@ -307,7 +306,7 @@
 | survivor wetsuit | 100 | 10 | 5.5 | 5.5 | MIDDLE |
 | survivor belt | 15 | 2 | 4.0 | 3.0 | WAIST |
 | survivor harness | 8 | 4 | 3.0 | 0.6 | BELTED |
-
+## Head
 | Name | average_coverage | average_encumbrance | average_resist | armor_efficiency | layer |
 |-----|-----|-----|-----|-----|-----|
 | Jedi cloak | 65 | 3 | 0.3 | 0.7 | OUTER |
@@ -406,7 +405,7 @@
 | survivor wetsuit hood | 100 | 25 | 5.5 | 2.2 | OUTER |
 | scavenger cowl | 100 | 14 | 5.2 | 3.7 | MIDDLE |
 | survivor firehood | 100 | 30 | 8.8 | 2.9 | OUTER |
-
+## Eyes
 | Name | average_coverage | average_encumbrance | average_resist | armor_efficiency | layer |
 |-----|-----|-----|-----|-----|-----|
 | pair of eclipse glasses | 80 | 10 | 1.0 | 0.8 | MIDDLE |
@@ -466,7 +465,7 @@
 | nomad cowl | 95 | 12 | 4.5 | 3.6 | MIDDLE |
 | scavenger cowl | 100 | 14 | 5.2 | 3.7 | MIDDLE |
 | survivor goggles | 100 | 20 | 9.0 | 4.5 | MIDDLE |
-
+## Mouth
 | Name | average_coverage | average_encumbrance | average_resist | armor_efficiency | layer |
 |-----|-----|-----|-----|-----|-----|
 | tactical full helmet | 100 | 22 | 22.0 | 10.0 | MIDDLE |
@@ -502,7 +501,7 @@
 | faraday chainmail suit | 100 | 30 | 10.5 | 3.5 | OUTER |
 | nomad cowl | 95 | 12 | 4.5 | 3.6 | MIDDLE |
 | scavenger cowl | 100 | 14 | 5.2 | 3.7 | MIDDLE |
-
+## Arms
 | Name | average_coverage | average_encumbrance | average_resist | armor_efficiency | layer |
 |-----|-----|-----|-----|-----|-----|
 | pair of 2-by-arm guards | 28 | 9 | 7.5 | 2.3 | OUTER |
@@ -676,7 +675,7 @@
 | XL survivor suit | 100 | 17 | 9.0 | 5.3 | MIDDLE |
 | winter survivor suit | 100 | 20 | 11.2 | 5.6 | MIDDLE |
 | survivor wetsuit | 100 | 10 | 5.5 | 5.5 | MIDDLE |
-
+# Hands
 | Name | average_coverage | average_encumbrance | average_resist | armor_efficiency | layer |
 |-----|-----|-----|-----|-----|-----|
 | wrist bandolier | 5 | 1 | 1.0 | 0.5 | BELTED |
@@ -744,7 +743,7 @@
 | pair of survivor wetsuit gloves | 100 | 25 | 1.8 | 0.7 | MIDDLE |
 | pair of heavy survivor gloves | 100 | 30 | 17.0 | 5.7 | MIDDLE |
 | pair of survivor firegloves | 100 | 30 | 5.2 | 1.7 | MIDDLE |
-
+## Legs
 | Name | average_coverage | average_encumbrance | average_resist | armor_efficiency | layer |
 |-----|-----|-----|-----|-----|-----|
 | leg ammo pouch | 15 | 0 | 2.0 | 3.0 | BELTED |
@@ -967,7 +966,7 @@
 | XL survivor suit | 100 | 17 | 9.0 | 5.3 | MIDDLE |
 | winter survivor suit | 100 | 20 | 11.2 | 5.6 | MIDDLE |
 | survivor wetsuit | 100 | 10 | 5.5 | 5.5 | MIDDLE |
-
+## Feet
 | Name | average_coverage | average_encumbrance | average_resist | armor_efficiency | layer |
 |-----|-----|-----|-----|-----|-----|
 | ankle ammo pouch | 5 | 1 | 2.0 | 1.0 | BELTED |
