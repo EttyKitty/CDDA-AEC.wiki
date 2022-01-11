@@ -1,5 +1,5 @@
 ## Torso
-| Name | average_coverage | average_encumbrance | average_resist | armor_efficiency | layer |
+| Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | ammo pouch | 10 | 5 | 2.0 | 0.4 | WAIST |
 | ammo satchel | 20 | 4 | 2.0 | 1.0 | WAIST |
@@ -307,7 +307,7 @@
 | survivor belt | 15 | 2 | 4.0 | 3.0 | WAIST |
 | survivor harness | 8 | 4 | 3.0 | 0.6 | STRAPPED |
 ## Head
-| Name | average_coverage | average_encumbrance | average_resist | armor_efficiency | layer |
+| Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | Jedi cloak | 65 | 3 | 0.3 | 0.7 | OUTER |
 | ten-gallon hat | 50 | 20 | 0.3 | 0.1 | MIDDLE |
@@ -406,7 +406,7 @@
 | scavenger cowl | 100 | 14 | 5.2 | 3.7 | MIDDLE |
 | survivor firehood | 100 | 30 | 8.8 | 2.9 | OUTER |
 ## Eyes
-| Name | average_coverage | average_encumbrance | average_resist | armor_efficiency | layer |
+| Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | pair of eclipse glasses | 80 | 10 | 1.0 | 0.8 | MIDDLE |
 | leather eyepatch | 50 | 30 | 2.0 | 0.3 | SKINTIGHT |
@@ -466,7 +466,7 @@
 | scavenger cowl | 100 | 14 | 5.2 | 3.7 | MIDDLE |
 | survivor goggles | 100 | 20 | 9.0 | 4.5 | MIDDLE |
 ## Mouth
-| Name | average_coverage | average_encumbrance | average_resist | armor_efficiency | layer |
+| Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | tactical full helmet | 100 | 22 | 22.0 | 10.0 | MIDDLE |
 | barbute helm | 65 | 10 | 16.0 | 10.4 | MIDDLE |
@@ -502,7 +502,7 @@
 | nomad cowl | 95 | 12 | 4.5 | 3.6 | MIDDLE |
 | scavenger cowl | 100 | 14 | 5.2 | 3.7 | MIDDLE |
 ## Arms
-| Name | average_coverage | average_encumbrance | average_resist | armor_efficiency | layer |
+| Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | pair of 2-by-arm guards | 28 | 9 | 7.5 | 2.3 | OUTER |
 | pair of chitin arm guards | 4 | 4 | 10.5 | 1.1 | OUTER |
@@ -676,7 +676,7 @@
 | winter survivor suit | 100 | 20 | 11.2 | 5.6 | MIDDLE |
 | survivor wetsuit | 100 | 10 | 5.5 | 5.5 | MIDDLE |
 ## Hands
-| Name | average_coverage | average_encumbrance | average_resist | armor_efficiency | layer |
+| Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | wrist bandolier | 5 | 1 | 1.0 | 0.5 | STRAPPED |
 | Jedi cloak | 65 | 3 | 0.3 | 0.7 | OUTER |
@@ -744,7 +744,7 @@
 | pair of heavy survivor gloves | 100 | 30 | 17.0 | 5.7 | MIDDLE |
 | pair of survivor firegloves | 100 | 30 | 5.2 | 1.7 | MIDDLE |
 ## Legs
-| Name | average_coverage | average_encumbrance | average_resist | armor_efficiency | layer |
+| Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | leg ammo pouch | 15 | 0 | 2.0 | 3.0 | STRAPPED |
 | quiver | 10 | 3 | 2.0 | 0.7 | WAIST |
@@ -967,7 +967,7 @@
 | winter survivor suit | 100 | 20 | 11.2 | 5.6 | MIDDLE |
 | survivor wetsuit | 100 | 10 | 5.5 | 5.5 | MIDDLE |
 ## Feet
-| Name | average_coverage | average_encumbrance | average_resist | armor_efficiency | layer |
+| Name | Coverage | Encumbrance | Resist | Efficiency | Layer |
 |-----|-----|-----|-----|-----|-----|
 | ankle ammo pouch | 5 | 1 | 2.0 | 1.0 | STRAPPED |
 | pair of cord sandals | 40 | 10 | 2.0 | 0.8 | MIDDLE |
