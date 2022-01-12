@@ -26,6 +26,7 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | triple stacker ammo pouch | 6 | 0 | 0.5 | 0.3 | Strapped |
 | tactical shotshell pouch | 10 | 0 | 0.5 | 0.5 | Waist |
 | XL Kevlar vest | 85 | 17 | 10.0 | 5.0 | Outer |
+| US ballistic vest | 100 | 6 | 10.0 | 16.7 | Outer |
 | ESAPI ballistic plate | 27 | 2 | 37.5 | 50.6 | Normal |
 | ESBI ballistic plate | 14 | 1 | 37.5 | 52.5 | Normal |
 | dragon skin vest | 95 | 8 | 12.8 | 15.2 | Outer |
@@ -369,6 +370,8 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | leather armor helmet | 85 | 10 | 6.0 | 5.1 | Normal |
 | large wolf skull | 85 | 26 | 6.8 | 2.2 | Normal |
 | helmet liner | 100 | 0 | 0.5 | 5.0 | Skintight |
+| motorcycle helmet | 100 | 15 | 12.0 | 8.0 | Normal |
+| motorcycle helmet (raised visor) | 100 | 25 | 4.0 | 1.6 | Normal |
 | nasal helm | 55 | 2 | 9.0 | 24.8 | Normal |
 | great helm | 100 | 15 | 20.0 | 13.3 | Normal |
 | kettle helmet | 85 | 10 | 16.0 | 13.6 | Normal |
@@ -460,6 +463,7 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | barbute helm | 75 | 5 | 16.0 | 24.0 | Normal |
 | chitinous helmet | 90 | 8 | 14.0 | 15.8 | Normal |
 | kabuto | 75 | 10 | 12.0 | 9.0 | Normal |
+| motorcycle helmet | 100 | 15 | 12.0 | 8.0 | Normal |
 | nasal helm | 55 | 2 | 9.0 | 24.8 | Normal |
 | great helm | 100 | 15 | 20.0 | 13.3 | Normal |
 | scrap helmet | 80 | 22 | 10.0 | 3.6 | Outer |
@@ -497,6 +501,7 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | barbute helm | 75 | 5 | 16.0 | 24.0 | Normal |
 | chitinous helmet | 90 | 8 | 14.0 | 15.8 | Normal |
 | kabuto | 75 | 10 | 12.0 | 9.0 | Normal |
+| motorcycle helmet | 100 | 15 | 12.0 | 8.0 | Normal |
 | great helm | 100 | 15 | 20.0 | 13.3 | Normal |
 | scrap helmet | 80 | 22 | 10.0 | 3.6 | Outer |
 | Corinthian helm | 82 | 5 | 13.5 | 22.1 | Normal |
@@ -1112,4 +1117,3 @@ To sort it install a browser extension/script which allows sorting GitHub tables
 | pair of heavy survivor boots | 100 | 18 | 20.0 | 11.1 | Normal |
 
 </details>
-
