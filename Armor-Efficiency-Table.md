@@ -1,4 +1,9 @@
 To sort it install a browser extension/script which allows sorting GitHub tables. [GitHub Sort Content](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-sort-content) for example.
+
+All of the values in the table (aside from the Efficiency) are an average of that item. 
+ 
+The **Armor Efficiency** = ((**Average Coverage** / 10) * **Average Resist**) / **Average Encumbrance**.  
+10 is used instead of 100 for better representation.
 ## Torso
 <details>
   <summary>Spoiler</summary>
